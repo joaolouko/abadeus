@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "corporate_name": "Empresa XYZ Serviços Ltda",
+    "trade_name": "Empresa XYZ",
+    "cnpj": "12.345.678/0001-90",
+    "phone": "4833333333",
+    "email": "contato@empresa.com"
+  },
+  {
+    "id": 2,
+    "corporate_name": "Tech Solutions Ltda",
+    "trade_name": "Tech Solutions",
+    "cnpj": "98.765.432/0001-10",
+    "phone": "4844444444",
+    "email": "contato@techsolutions.com"
+  },
+  {
+    "id": 3,
+    "corporate_name": "Hub Criativo Coworking Ltda",
+    "trade_name": "Hub Criativo",
+    "cnpj": "45.678.912/0001-34",
+    "phone": "4835550000",
+    "email": "ola@hubcriativo.com"
+  }
+]

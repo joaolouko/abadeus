@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+backup-antes-da-migracao/
+package-lock.json
+next-env.d.ts

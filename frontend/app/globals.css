@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+/*
+ * Identidade visual Abadeus — Centro de Inovação Social (abadeus.org.br)
+ *   Marinho  #000134  fundos institucionais, cabeçalho e menu
+ *   Coral    #CC464D  ações principais (botões "Saiba mais"), destaques e datas
+ *   Grafite  #373636  texto
+ *   Tipografia: Poppins
+ *
+ * As telas usam as classes `blue-*` como cor primária e `slate-*` como neutros. Em vez de trocar
+ * classe por classe, redefinimos essas escalas: `blue` passa a ser o coral Abadeus e `slate` ganha
+ * um leve tom marinho, terminando no marinho institucional (slate-950).
+ */
+@theme {
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-navy: #000134;
+  --color-brand-navy-soft: #0b0b4a;
+  --color-brand-coral: #cc464d;
+  --color-brand-coral-dark: #ab3239;
+  --color-brand-ink: #373636;
+  /* Cinza do nome "ABADEUS" no logo oficial. */
+  --color-brand-gray: #605b58;
+
+  --color-blue-50: #fdf3f3;
+  --color-blue-100: #fbe4e5;
+  --color-blue-200: #f6cbcd;
+  --color-blue-300: #eea4a8;
+  --color-blue-400: #e2737a;
+  --color-blue-500: #d6575e;
+  --color-blue-600: #cc464d;
+  --color-blue-700: #ab3239;
+  --color-blue-800: #8e2c32;
+  --color-blue-900: #76292e;
+  --color-blue-950: #401114;
+
+  --color-slate-50: #f6f6f9;
+  --color-slate-100: #ededf3;
+  --color-slate-200: #dfdfe9;
+  --color-slate-300: #c5c5d6;
+  --color-slate-400: #9292ab;
+  --color-slate-500: #6b6b85;
+  --color-slate-600: #51516b;
+  --color-slate-700: #3b3a55;
+  --color-slate-800: #23224a;
+  --color-slate-900: #12113f;
+  --color-slate-950: #000134;
+
+  --color-indigo-50: #f1f1fb;
+  --color-indigo-100: #e1e1f6;
+  --color-indigo-600: #2c2b8f;
+  --color-indigo-700: #1f1e72;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-brand-ink);
+}
+
+/* Fundo institucional (marinho com brilho roxo/coral), usado no login e nos cabeçalhos. */
+.bg-abadeus-hero {
+  background-color: var(--color-brand-navy);
+  background-image:
+    radial-gradient(60rem 30rem at 85% 10%, rgb(204 70 77 / 0.35), transparent 60%),
+    radial-gradient(50rem 30rem at 10% 90%, rgb(98 38 160 / 0.45), transparent 60%);
+}

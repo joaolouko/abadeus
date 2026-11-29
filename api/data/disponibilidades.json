@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "space_id": 1,
+    "day_of_week": 1,
+    "start_time": "08:00",
+    "end_time": "18:00",
+    "is_external_allowed": false,
+    "valid_on": null
+  },
+  {
+    "id": 2,
+    "space_id": 1,
+    "day_of_week": 2,
+    "start_time": "08:00",
+    "end_time": "18:00",
+    "is_external_allowed": false,
+    "valid_on": null
+  },
+  {
+    "id": 3,
+    "space_id": 1,
+    "day_of_week": 3,
+    "start_time": "08:00",
+    "end_time": "18:00",
+    "is_external_allowed": false,
+    "valid_on": null
+  },
+  {
+    "id": 4,
+    "space_id": 1,
+    "day_of_week": 4,
+    "start_time": "08:00",
+    "end_time": "18:00",
+    "is_external_allowed": false,
+    "valid_on": null
+  },
+  {
+    "id": 5,
+    "space_id": 1,
+    "day_of_week": 5,
+    "start_time": "08:00",
+    "end_time": "18:00",
+    "is_external_allowed": false,
+    "valid_on": null
+  },
+  {
+    "id": 6,
+    "space_id": 2,
+    "day_of_week": 1,
+    "start_time": "08:00",
+    "end_time": "22:00",
+    "is_external_allowed": true,
+    "valid_on": null
+  },
+  {
+    "id": 7,
+    "space_id": 2,
+    "day_of_week": 2,
+    "start_time": "08:00",
+    "end_time": "22:00",
+    "is_external_allowed": true,
+    "valid_on": null
+  },
+  {
+    "id": 8,
+    "space_id": 2,
+    "day_of_week": 3,
+    "start_time": "08:00",
+    "end_time": "22:00",
+    "is_external_allowed": true,
+    "valid_on": null
+  },
+  {
+    "id": 9,
+    "space_id": 2,
+    "day_of_week": 4,
+    "start_time": "08:00",
+    "end_time": "22:00",
+    "is_external_allowed": true,
+    "valid_on": null
+  },
+  {
+    "id": 10,
+    "space_id": 2,
+    "day_of_week": 5,
+    "start_time": "08:00",
+    "end_time": "22:00",
+    "is_external_allowed": true,
+    "valid_on": null
+  },
+  {
+    "id": 11,
+    "space_id": 3,
+    "day_of_week": 1,
+    "start_time": "08:00",
+    "end_time": "18:00",
+    "is_external_allowed": false,
+    "valid_on": null
+  },
+  {
+    "id": 12,
+    "space_id": 3,
+    "day_of_week": 2,
+    "start_time": "08:00",
+    "end_time": "18:00",
+    "is_external_allowed": false,
+    "valid_on": null
+  },
+  {
+    "id": 13,
+    "space_id": 3,
+    "day_of_week": 3,
+    "start_time": "08:00",
+    "end_time": "18:00",
+    "is_external_allowed": false,
+    "valid_on": null
+  },
+  {
+    "id": 14,
+    "space_id": 3,
+    "day_of_week": 4,
+    "start_time": "08:00",
+    "end_time": "18:00",
+    "is_external_allowed": false,
+    "valid_on": null
+  },
+  {
+    "id": 15,
+    "space_id": 3,
+    "day_of_week": 5,
+    "start_time": "08:00",
+    "end_time": "18:00",
+    "is_external_allowed": false,
+    "valid_on": null
+  },
+  {
+    "id": 16,
+    "space_id": 4,
+    "day_of_week": 1,
+    "start_time": "07:00",
+    "end_time": "22:00",
+    "is_external_allowed": true,
+    "valid_on": null
+  },
+  {
+    "id": 17,
+    "space_id": 4,
+    "day_of_week": 2,
+    "start_time": "07:00",
+    "end_time": "22:00",
+    "is_external_allowed": true,
+    "valid_on": null
+  },
+  {
+    "id": 18,
+    "space_id": 4,
+    "day_of_week": 3,
+    "start_time": "07:00",
+    "end_time": "22:00",
+    "is_external_allowed": true,
+    "valid_on": null
+  },
+  {
+    "id": 19,
+    "space_id": 4,
+    "day_of_week": 4,
+    "start_time": "07:00",
+    "end_time": "22:00",
+    "is_external_allowed": true,
+    "valid_on": null
+  },
+  {
+    "id": 20,
+    "space_id": 4,
+    "day_of_week": 5,
+    "start_time": "07:00",
+    "end_time": "22:00",
+    "is_external_allowed": true,
+    "valid_on": null
+  },
+  {
+    "id": 21,
+    "space_id": 4,
+    "day_of_week": 6,
+    "start_time": "08:00",
+    "end_time": "14:00",
+    "is_external_allowed": true,
+    "valid_on": null
+  }
+]

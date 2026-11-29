@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Sala de Reuniões",
+    "type": "MEETING_ROOM",
+    "capacity": 10,
+    "description": "Sala para reuniões e apresentações",
+    "equipment": ["Projetor", "TV 55\"", "Videoconferência", "Quadro branco"],
+    "is_active": true,
+    "company_id": 1
+  },
+  {
+    "id": 2,
+    "name": "Auditório Principal",
+    "type": "MEETING_ROOM",
+    "capacity": 100,
+    "description": "Auditório para eventos e conferências",
+    "equipment": ["Projetor", "Sistema de som", "Microfones sem fio", "Palco"],
+    "is_active": true,
+    "company_id": 1
+  },
+  {
+    "id": 3,
+    "name": "Sala de Treinamento",
+    "type": "LAB",
+    "capacity": 30,
+    "description": "Espaço equipado para treinamentos corporativos",
+    "equipment": ["30 computadores", "Projetor", "Ar-condicionado"],
+    "is_active": true,
+    "company_id": 2
+  },
+  {
+    "id": 4,
+    "name": "Coworking Aberto",
+    "type": "COWORKING",
+    "capacity": 40,
+    "description": "Estações de trabalho compartilhadas com internet de alta velocidade",
+    "equipment": ["Wi-Fi", "Armários", "Café"],
+    "is_active": true,
+    "company_id": 3
+  },
+  {
+    "id": 5,
+    "name": "Laboratório de Prototipagem",
+    "type": "LAB",
+    "capacity": 8,
+    "description": "Laboratório em reforma, indisponível para novas reservas",
+    "equipment": ["Impressora 3D", "Bancada de eletrônica"],
+    "is_active": false,
+    "company_id": 3
+  }
+]

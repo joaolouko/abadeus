@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "email": "joao@email.com",
+    "password_hash": "$2b$12$BhY0O29yOX2zKbxxGJUAA.eUsTILtKolB09rjVixwV4axTHAVa0F2",
+    "name": "João da Silva",
+    "phone": "48999999999",
+    "role": "ADMIN",
+    "cpf_cnpj": null,
+    "company_id": null,
+    "created_at": "2026-11-10T23:58:21.350Z"
+  },
+  {
+    "id": 2,
+    "email": "maria@email.com",
+    "password_hash": "$2b$12$lNeeoZ9p08x2AQZr8Yx7vOe3hapHGvFPjkZ8USaeL.6SsIq2B2wy2",
+    "name": "Maria Souza",
+    "phone": "48988888888",
+    "role": "CLIENT",
+    "cpf_cnpj": "123.456.789-09",
+    "company_id": 1,
+    "created_at": "2026-11-10T23:58:21.768Z"
+  },
+  {
+    "id": 3,
+    "email": "carlos@email.com",
+    "password_hash": "$2b$12$.Kp/LXNPmWifmw5Lm4r9R.HMZ29PI0/DPafDXVXw.6Hq8aeLxNqB6",
+    "name": "Carlos Oliveira",
+    "phone": "48977777777",
+    "role": "CLIENT",
+    "cpf_cnpj": "987.654.321-00",
+    "company_id": 2,
+    "created_at": "2026-11-10T23:58:22.186Z"
+  },
+  {
+    "id": 4,
+    "email": "cliente.demo@email.com",
+    "password_hash": "$2b$12$pDVMPjBC.nxtP8VhYnFZ2eVZBhUOCPeQjY5yBcwx.65LkC6E3ul4q",
+    "name": "Fernanda Cliente",
+    "phone": null,
+    "role": "CLIENT",
+    "cpf_cnpj": null,
+    "company_id": null,
+    "created_at": "2026-11-13T22:54:07.572Z"
+  },
+  {
+    "id": 5,
+    "email": "recepcao.demo@email.com",
+    "password_hash": "$2b$12$pDVMPjBC.nxtP8VhYnFZ2eVZBhUOCPeQjY5yBcwx.65LkC6E3ul4q",
+    "name": "Ana Recepção",
+    "phone": null,
+    "role": "RECEPTION",
+    "cpf_cnpj": null,
+    "company_id": null,
+    "created_at": "2026-11-13T22:54:07.573Z"
+  }
+]
