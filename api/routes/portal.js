@@ -108,6 +108,8 @@ router.post(
         if (spaceId === null || !start || !end)
             return res.status(400).json({ mensagem: 'Informe um espaço, data e horários válidos.' });
         if (end <= start) return res.status(400).json({ mensagem: 'O horário de fim deve ser posterior ao início.' });
+        if (start <= new Date())
+            return res.status(400).json({ mensagem: 'Não é possível solicitar um horário que já começou ou passou.' });
         return withSpaceLocks([spaceId], async (db) => {
             const problem = await validateReservationAvailability(
                 { spaceId, userId: req.user.id, start, end, status: 'PENDING' },

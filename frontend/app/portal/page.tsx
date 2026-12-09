@@ -52,16 +52,22 @@ function availableStarts(data: PortalAvailability | null, date: string, duration
     ...data.reservations.map((item) => ({ start: item.start_datetime, end: item.end_datetime })),
     ...data.blocks.map((item) => ({ start: item.start_datetime, end: item.end_datetime })),
   ]
-    .filter((item) => businessDate(item.start) === date || businessDate(item.end) === date)
+    // Inclui também bloqueios de vários dias que começam antes e terminam depois da data escolhida.
+    .filter((item) => businessDate(item.start) <= date && businessDate(item.end) >= date)
     .map((item) => ({
       start: businessDate(item.start) < date ? 0 : businessMinutes(item.start),
       end: businessDate(item.end) > date ? 1440 : businessMinutes(item.end),
     }));
+  // Só oferece horários que ainda não começaram (no fuso de negócio); datas passadas ficam sem horários.
+  const nowIso = new Date().toISOString();
+  const today = businessDate(nowIso);
+  const earliest = date < today ? 1440 : date === today ? businessMinutes(nowIso) + 1 : 0;
   const starts = new Set<number>();
   for (const window of data.windows) {
     const start = Number(window.start_time.slice(0, 2)) * 60 + Number(window.start_time.slice(3));
     const end = Number(window.end_time.slice(0, 2)) * 60 + Number(window.end_time.slice(3));
     for (let time = start; time + duration <= end; time += 30) {
+      if (time < earliest) continue;
       if (!busy.some((range) => time < range.end && time + duration > range.start)) starts.add(time);
     }
   }
@@ -147,8 +153,9 @@ export default function PortalPage() {
 
   const starts = useMemo(() => availableStarts(availability, date, duration), [availability, date, duration]);
   const selected = spaces.find((space) => space.id === selectedSpace) ?? null;
+  const nowIso = new Date().toISOString();
   const upcoming = reservations
-    .filter((booking) => ["PENDING", "APPROVED"].includes(booking.status))
+    .filter((booking) => ["PENDING", "APPROVED"].includes(booking.status) && booking.end_datetime > nowIso)
     .sort((a, b) => a.start_datetime.localeCompare(b.start_datetime));
 
   const requestBooking = async () => {
